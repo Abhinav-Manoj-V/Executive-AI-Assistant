@@ -1,0 +1,15 @@
+{
+  "mode": "local Ollama with mock productivity proposal",
+  "success": true,
+  "pending_for_review": true,
+  "local_requests": 1,
+  "workspace_usage": {
+    "provider": "ollama",
+    "requests": 3,
+    "unconfirmed_requests": 0,
+    "input_tokens": 309,
+    "output_tokens": 279
+  },
+  "result_kind": "proposal",
+  "ms": 30290.08
+}

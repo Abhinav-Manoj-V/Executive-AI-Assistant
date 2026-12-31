@@ -1,0 +1,30 @@
+operation,mode,ms
+FastAPI in-process startup,cold,368.9
+Document upload,warm,275.0
+Document upload,warm,65.97
+Document upload,warm,54.15
+Document upload,warm,51.42
+Document upload,warm,59.98
+Document upload,warm,65.37
+MiniLM and Qdrant indexing batch,cold,3174.38
+MiniLM and Qdrant indexing batch,warm,223.34
+Dashboard API,warm,45.41
+Dashboard API,warm,52.18
+Dashboard API,warm,57.66
+Dashboard API,warm,44.68
+Dashboard API,warm,79.88
+Dashboard API,warm,48.36
+Dashboard API,warm,61.06
+Dashboard API,warm,60.22
+Dashboard API,warm,50.04
+Dashboard API,warm,39.88
+Dashboard API,warm,33.4
+Dashboard API,warm,64.85
+RAG API search,warm,398.29
+RAG API search,warm,256.7
+RAG API search,warm,185.31
+RAG API search,warm,277.62
+RAG API search,warm,103.23
+RAG API search,warm,88.47
+RAG API search,warm,86.85
+PostgreSQL indexed account lookup,warm,0.334

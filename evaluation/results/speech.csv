@@ -1,0 +1,7 @@
+id,condition,voice,reference,transcript,word_errors,words,char_errors,chars,ms,audio_s,cold,expected_action,observed_action,exact_command_match,error
+S1,clear,Windows default synthetic voice,Show inbox.,Show in box.,2,2,1,10,1720.42,1.76,True,read_productivity,read_productivity,True,
+S2,slow,Windows default synthetic voice,Show tomorrow's calendar.,Show tomorrow's calendar.,0,3,0,24,1186.9,3.11,False,read_productivity,read_productivity,True,
+S3,fast,Windows default synthetic voice,Add task review the Cedar supplier quote.,Add Task Review the Cedar Supplier Quote.,0,7,0,40,1243.27,2.58,False,add_task,add_task,True,
+S4,noise,Windows default synthetic voice,Give me my executive briefing for today.,Give me my executive briefing for today.,0,7,0,39,1495.47,2.94,False,executive_briefing,executive_briefing,True,
+S5,clear scheduling vocabulary,Windows default synthetic voice,Schedule a project review meeting tomorrow at ten A M.,Schedule a project review meeting tomorrow at 10am.,3,10,5,53,1678.59,3.86,False,schedule_event,schedule_event,True,
+S6,clear long command,Windows default synthetic voice,Find the latest email about our project review and draft a professional reply.,Find the latest email about our project review and draft a professional reply.,0,13,0,77,1374.4,5.12,False,draft_reply,draft_reply,True,

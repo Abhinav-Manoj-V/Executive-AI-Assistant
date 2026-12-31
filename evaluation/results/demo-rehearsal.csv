@@ -1,0 +1,8 @@
+check,result,elapsed_ms
+"Registration, personal workspace, onboarding and mock connections",pass,3834.15
+"Default-deny access, permission request, grants and seeded productivity fixtures",pass,668.25
+Approved mock calendar creation and repeat decision,pass,228.55
+"Contextual draft, rejection and a separate pending demonstration proposal",pass,259.3
+Indexed business document and scoped citation,pass,4502.23
+"Meeting audio, transcript, decision and reviewed task/reminder conversion",pass,19152.05
+"All four workflow results, pending follow-up approval and audit trail",pass,34431.74

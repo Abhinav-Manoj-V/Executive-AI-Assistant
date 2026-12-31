@@ -1,0 +1,10 @@
+{
+  "cpu_host_active_percent": 49.56,
+  "ram_total_bytes": 17099001856,
+  "ram_used_bytes_at_start": 15027765248,
+  "ram_used_bytes_at_end": 15023161344,
+  "windows_cpu_identifier": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+  "disk_whisper_bytes": 147882941,
+  "disk_minilm_bytes": 90871461,
+  "disk_frontend_build_bytes": 102314663
+}

@@ -1,0 +1,37 @@
+{
+  "FastAPI in-process startup (cold)": {
+    "n": 1,
+    "median_ms": 368.9,
+    "p95_ms": null
+  },
+  "Document upload (warm)": {
+    "n": 6,
+    "median_ms": 62.675,
+    "p95_ms": 275.0
+  },
+  "MiniLM and Qdrant indexing batch (warm)": {
+    "n": 1,
+    "median_ms": 223.34,
+    "p95_ms": null
+  },
+  "MiniLM and Qdrant indexing batch (cold)": {
+    "n": 1,
+    "median_ms": 3174.38,
+    "p95_ms": null
+  },
+  "PostgreSQL indexed account lookup (warm)": {
+    "n": 1,
+    "median_ms": 0.334,
+    "p95_ms": null
+  },
+  "Dashboard API (warm)": {
+    "n": 12,
+    "median_ms": 51.11,
+    "p95_ms": 79.88
+  },
+  "RAG API search (warm)": {
+    "n": 7,
+    "median_ms": 185.31,
+    "p95_ms": 398.29
+  }
+}

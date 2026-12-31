@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #f2f6f5;
+  --color-foreground: #142a27;
+  --color-card: #ffffff;
+  --color-card-foreground: #142a27;
+  --color-border: #dbe6e3;
+  --color-muted-foreground: #526863;
+  --color-accent: #12685b;
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+}
+
+html {
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-background: #101a19;
+  --color-foreground: #e4efed;
+  --color-card: #192725;
+  --color-card-foreground: #e4efed;
+  --color-border: #36514d;
+  --color-muted-foreground: #aec5c0;
+  --color-accent: #217b6e;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    color-scheme: dark;
+    --color-background: #101a19;
+    --color-foreground: #e4efed;
+    --color-card: #192725;
+    --color-card-foreground: #e4efed;
+    --color-border: #36514d;
+    --color-muted-foreground: #aec5c0;
+    --color-accent: #217b6e;
+  }
+}
+
+.bg-white {
+  background-color: var(--color-card);
+}
+
+html[data-theme="dark"] :is(a.text-accent, button.text-accent) {
+  color: #83d8c8;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) :is(a.text-accent, button.text-accent) {
+    color: #83d8c8;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid #4da192;
+  outline-offset: 2px;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--color-background);
+  color: var(--color-foreground);
+}

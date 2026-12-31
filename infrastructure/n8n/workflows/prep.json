@@ -1,0 +1,91 @@
+{
+  "id": "ExecP8Prep0001",
+  "name": "Executive AI · Meeting preparation",
+  "active": false,
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "190a4751-28e6-41fd-90ba-2b45e6595d15",
+      "name": "Manual trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 5
+            }
+          ]
+        }
+      },
+      "id": "70ad86a4-80fb-480b-af07-2db6d8ba05b3",
+      "name": "Schedule trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        180
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT public.enqueue_workflow_tick('prep') AS queued;",
+        "options": {}
+      },
+      "id": "35ef3edc-3b80-4989-9184-dc8b18cfa83d",
+      "name": "Queue workflow tick",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        300,
+        80
+      ],
+      "credentials": {
+        "postgres": {
+          "id": "ExecP8QueueCred1",
+          "name": "Executive workflow tick queue"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Manual trigger": {
+      "main": [
+        [
+          {
+            "node": "Queue workflow tick",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule trigger": {
+      "main": [
+        [
+          {
+            "node": "Queue workflow tick",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "UTC",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none",
+    "saveManualExecutions": false
+  },
+  "pinData": {}
+}

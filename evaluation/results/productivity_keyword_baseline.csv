@@ -1,0 +1,8 @@
+id,task,keyword_ms,rag_api_ms,keyword_candidates,rag_cited_sources,keyword_source_correct,rag_answer_correct
+R1,fact source selection,0.058,398.29,6,1,True,True
+R2,fact source selection,0.043,256.7,6,1,True,True
+R3,fact source selection,0.052,185.31,6,1,True,True
+R4,fact source selection,0.04,277.62,6,1,True,True
+R5,fact source selection,0.041,103.23,6,1,True,False
+R6,fact source selection,0.039,88.47,6,0,True,True
+R7,fact source selection,0.039,86.85,6,0,False,True

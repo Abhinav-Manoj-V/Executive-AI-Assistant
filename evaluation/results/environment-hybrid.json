@@ -1,0 +1,11 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "logical_cores": 12,
+  "python": "3.12.16",
+  "ollama_model": "qwen3:4b",
+  "whisper": "base",
+  "whisper_device": "CPU int8",
+  "whisper_language": "auto",
+  "api_expenses_usd": 0,
+  "failures": {}
+}

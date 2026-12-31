@@ -1,0 +1,15 @@
+# Phase 10 experimental results
+
+All results below use the committed synthetic [cases](../evaluation/cases.json) and [reproduction commands](../evaluation/README.md).
+
+| Experiment | Actual result |
+|---|---|
+| Raw intent baseline | Mock rules matched 15/19 final intents, complete tool plans and specified parameters. Direct Ollama matched 3/19 in each measure, validated 17/19 plans and selected an unexpected tool in 14/19. One request timed out and one plan failed validation. The direct model often chose Knowledge for unrelated requests. |
+| Hybrid routing after refinement | **14/19** exact plans and **19/19** valid plans, versus **3/19** and **17/19** with direct Ollama. The remaining five unexpected-tool routes were from model fallback. Final standalone mock routing matched **18/19**. The refinements used this development set, so these scores do not estimate performance on held-out commands. |
+| Production extractive RAG | Correct source in all five answerable queries. P@3 **0.333**, selected-citation precision **1.00**, recall@3 **1.00** and MRR **1.00** among answerable items. Four of five answers included the expected fact. Both unsupported items abstained. This is **6/7** overall under the stated rubric. All returned quotes were exact source substrings. |
+| Same-model retrieval comparison | Ollama with excerpts answered **4/5** answerable items correctly versus **0/5** without excerpts. Both variants abstained on both unsupported questions. The unsupported-query answer rate was **0/2** in each condition. The Birch operational memo was retrieved but the selected sentence did not contain the requested staffing quantity. |
+| Whisper | **5/42** word edits (WER **11.9%**) and **6/243** character edits (CER **2.47%**, normalized spaces included). Case-insensitive command recovery was **6/6** after handling “in box” and spoken hours and normalizing the scoring comparison. These are the tuned demonstration cases. Acoustic output and WER were unchanged from the earlier run. |
+| Meeting intelligence | Actions **5/5** precision, **5/6** recall and **0.909** F1. Decisions **3/3**, with every decision/nondecision line classified correctly in this set. All five matched actions retained the annotated owner/deadline. Mean overview source-line coverage was **93.75%**. No off-rubric line remained after filtering a planted instruction. The extractor missed a bare imperative as an action. |
+| Productivity | A machine keyword comparator picked the correct source or abstained on **6/7**. RAG returned the expected fact or abstained on **6/7**. The synthetic demo completed seven groups of checks. These measure procedure and system behavior. Human task time, interactions and percentage savings remain unmeasured. |
+
+[Intent CSV](../evaluation/results/intent.csv) · [Hybrid CSV](../evaluation/results/intent_hybrid.csv) · [RAG CSV](../evaluation/results/rag.csv) · [Speech CSV](../evaluation/results/speech.csv) · [Meeting CSV](../evaluation/results/meeting.csv) · [Keyword comparison](../evaluation/results/productivity_keyword_baseline.csv) · [Chart](../evaluation/results/observed-results.svg)

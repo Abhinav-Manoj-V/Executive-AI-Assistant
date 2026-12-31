@@ -1,0 +1,61 @@
+{
+  "python_pins": 94,
+  "findings": {
+    "pydantic-settings==2.14.1": [
+      "GHSA-4xgf-cpjx-pc3j"
+    ],
+    "pypdf==6.14.2": [
+      "GHSA-23w6-3w8w-8484",
+      "GHSA-39mj-jf6j-2qj3",
+      "GHSA-42gh-23hr-vphw",
+      "GHSA-4vqv-7265-gm2w",
+      "GHSA-5849-834g-hvw5",
+      "GHSA-5hx5-vpf9-5wcv",
+      "GHSA-5jq2-8x83-x246",
+      "GHSA-62m5-6wh8-28x7",
+      "GHSA-6c7f-9265-g8fw",
+      "GHSA-6vvc-x485-93v7",
+      "GHSA-763m-79hh-57f2",
+      "GHSA-7mh2-4gg2-979f",
+      "GHSA-9mx8-4j7g-633p",
+      "GHSA-cgf9-327m-v77c",
+      "GHSA-cggf-277g-3q54",
+      "GHSA-f54x-cmq8-qg57",
+      "GHSA-fc8x-2rww-xw9m",
+      "GHSA-fp3f-mc75-235c",
+      "GHSA-fp3h-c4fm-7vvf",
+      "GHSA-fwg2-594c-jp42",
+      "GHSA-g9cg-prrw-2r8q",
+      "GHSA-gmh7-3g9r-mjh5",
+      "GHSA-jp53-mhqp-8xcg",
+      "GHSA-jr96-gvgh-j3r4",
+      "GHSA-jw7q-gvrg-4vj3",
+      "GHSA-mfr5-77xh-9j7h",
+      "GHSA-php9-fj8v-98fj",
+      "GHSA-qfv9-64jg-mh7p",
+      "GHSA-qv6h-rv94-w285",
+      "GHSA-v247-6f48-mgcj",
+      "GHSA-w23x-9jrw-r45c",
+      "GHSA-x3rh-gjgm-fmqc",
+      "PYSEC-2026-3655",
+      "PYSEC-2026-3656",
+      "PYSEC-2026-3910",
+      "PYSEC-2026-3911",
+      "PYSEC-2026-3912",
+      "PYSEC-2026-3913",
+      "PYSEC-2026-4153",
+      "PYSEC-2026-4154",
+      "PYSEC-2026-4155",
+      "PYSEC-2026-4156",
+      "PYSEC-2026-4157",
+      "PYSEC-2026-4158",
+      "PYSEC-2026-4159",
+      "PYSEC-2026-4160"
+    ],
+    "pywin32==312; sys_platform == \"win32\"": [
+      "GHSA-hwfp-hg2m-9vr2",
+      "PYSEC-2021-112"
+    ]
+  },
+  "pagination_pending": false
+}

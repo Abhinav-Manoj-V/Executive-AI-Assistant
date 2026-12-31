@@ -1,0 +1,25 @@
+operation,mode,ms,http_status
+Frontend login HTML,first,8.9,200
+Frontend login HTML,warm,3.67,200
+Frontend login HTML,warm,4.33,200
+Frontend login HTML,warm,3.63,200
+Frontend login HTML,warm,3.48,200
+Frontend login HTML,warm,3.16,200
+Frontend login HTML,warm,3.46,200
+Frontend login HTML,warm,3.73,200
+Frontend login HTML,warm,3.67,200
+Frontend login HTML,warm,2.89,200
+Frontend login HTML,warm,2.69,200
+Frontend login HTML,warm,3.01,200
+FastAPI readiness,first,7.49,200
+FastAPI readiness,warm,7.22,200
+FastAPI readiness,warm,7.6,200
+FastAPI readiness,warm,6.81,200
+FastAPI readiness,warm,6.18,200
+FastAPI readiness,warm,6.15,200
+FastAPI readiness,warm,6.7,200
+FastAPI readiness,warm,6.45,200
+FastAPI readiness,warm,6.77,200
+FastAPI readiness,warm,7.77,200
+FastAPI readiness,warm,7.67,200
+FastAPI readiness,warm,7.12,200
